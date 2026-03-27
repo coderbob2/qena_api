@@ -1,0 +1,26 @@
+{
+  "name": "qena-api-integration",
+  "version": "1.0.0",
+  "description": "Qena Third Party API Integration - Full Stack Application",
+  "scripts": {
+    "install": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "start": "npm start --prefix backend",
+    "build": "npm run build --prefix frontend",
+    "clean": "rm -rf backend/node_modules frontend/node_modules node_modules",
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend"
+  },
+  "keywords": [
+    "qena",
+    "banking",
+    "api",
+    "loan",
+    "fintech"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
