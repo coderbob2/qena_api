@@ -6,6 +6,7 @@ const api = axios.create({
   baseURL: API_BASE_URL,
   headers: {
     'Content-Type': 'application/json',
+    'Authorization': 'Bearer 0397ea324b08bdfabaf3f0364a376c65ffbaac97b518d7a7c344d212f93df260',
   },
 });
 
